@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultura Agrinho</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f9f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #3cb371;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        }
+
+        img {
+            width: 100%;
+            max-width: 600px;
+            display: block;
+            margin: 15px auto;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Cultura Agrinho</h1>
+        <p>Educação, Sustentabilidade e Valorização do Campo</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#objetivos">Objetivos</a>
+        <a href="#importancia">Importância</a>
+    </nav>
+
+    <section id="sobre">
+        <h2>O que é o Agrinho?</h2>
+        <p>
+            O Agrinho é um programa educacional que promove a integração entre
+            escola, família e comunidade, incentivando valores como cidadania,
+            sustentabilidade, respeito ao meio ambiente e valorização da cultura
+            do campo.
+        </p>
+    </section>
+
+    <section id="objetivos">
+        <h2>Objetivos do Programa</h2>
+        <ul>
+            <li>Promover a educação ambiental.</li>
+            <li>Estimular a cidadania e a responsabilidade social.</li>
+            <li>Valorizar o trabalho no campo.</li>
+            <li>Desenvolver práticas sustentáveis.</li>
+            <li>Fortalecer a relação entre campo e cidade.</li>
+        </ul>
+    </section>
+
+    <section id="importancia">
+        <h2>Importância da Cultura Agrinho</h2>
+        <p>
+            A cultura Agrinho ajuda a conscientizar crianças e jovens sobre a
+            importância da agricultura, da preservação ambiental e da produção
+            sustentável de alimentos. Além disso, contribui para a formação de
+            cidadãos mais responsáveis e comprometidos com o futuro.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854" alt="Campo e agricultura">
+    </section>
+
+    <footer>
+        <p>Projeto HTML - Cultura Agrinho © 2026</p>
+    </footer>
+
+</body>
+</html>
